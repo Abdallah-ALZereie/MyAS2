@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Application & Navigation -->
+    <string name="app_name">SmartLearn</string>
+    <string name="app_subtitle">Mobile App Development Fundamentals</string>
+    <string name="course_overview_title">Course Dashboard</string>
+    <string name="course_overview_desc">Master core Android concepts with 5 interactive, personalized lessons.</string>
+    <string name="action_settings">Settings</string>
+    <string name="nav_back">Back</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="language_section_title">App Language</string>
+    <string name="language_section_desc">Choose your preferred language for the application interface and educational content.</string>
+    <string name="lang_english">English (English)</string>
+    <string name="lang_arabic">Arabic (العربية)</string>
+    <string name="text_size_section_title">Text Size</string>
+    <string name="text_size_section_desc">Adjust text scaling across all screens for enhanced readability.</string>
+    <string name="size_small">Small</string>
+    <string name="size_medium">Medium</string>
+    <string name="size_large">Large</string>
+    <string name="live_preview_title">Live Text Preview</string>
+    <string name="preview_card_category">Preview Category • 5 min read</string>
+    <string name="preview_card_title">Interactive Typography Scaling</string>
+    <string name="preview_card_body">Selecting a text size option instantly updates this preview and applies across all screens in real time.</string>
+
+    <!-- Lesson Detail Screen -->
+    <string name="key_takeaways_title">Key Takeaways</string>
+    <string name="lesson_overview_title">Lesson Content</string>
+    <string name="active_preferences">Active Config</string>
+    <string name="active_config_format">%1$s • %2$s</string>
+    <string name="badge_lang_en">English</string>
+    <string name="badge_lang_ar">العربية</string>
+    <string name="badge_size_small">Small Text</string>
+    <string name="badge_size_medium">Medium Text</string>
+    <string name="badge_size_large">Large Text</string>
+
+    <!-- Lesson 1: Architecture -->
+    <string name="lesson_1_title">Introduction to Android Architecture &amp; Components</string>
+    <string name="lesson_1_category">Architecture</string>
+    <string name="lesson_1_read_time">5 min read</string>
+    <string name="lesson_1_takeaways">• Android relies on a layered architecture (Linux Kernel, HAL, ART runtime, Native Libraries, Java API Framework, System Apps).\n• Core app components include Activity, Service, BroadcastReceiver, and ContentProvider.\n• Clean component decoupling ensures app stability, background task efficiency, and modular maintenance.</string>
+    <string name="lesson_1_content">Modern Android application architecture is structured into robust, decoupled layers that enable scalability and stability across millions of devices.\n\nAt the foundational level, the Linux Kernel handles process management, hardware abstraction, and device security. Above it, the Android Runtime (ART) executes compiled bytecode efficiently using Ahead-Of-Time (AOT) and Just-In-Time (JIT) compilation.\n\nApplications interact with system hardware via the Java API Framework. This framework exposes key building blocks known as the 4 Core Application Components:\n1. Activities: Present visual interfaces for user interaction.\n2. Services: Execute long-running background tasks without UI.\n3. Broadcast Receivers: Listen to system-wide announcements and notifications.\n4. Content Providers: Securely manage and share application data with other apps.\n\nAdhering to recommended architectural guidelines ensures that UI logic remains separated from business logic, making your applications easily testable, maintainable, and responsive.</string>
+
+    <!-- Lesson 2: Core Components -->
+    <string name="lesson_2_title">Understanding Activities, Lifecycles, and Intents</string>
+    <string name="lesson_2_category">Core Components</string>
+    <string name="lesson_2_read_time">6 min read</string>
+    <string name="lesson_2_takeaways">• The Activity lifecycle consists of onCreate, onStart, onResume, onPause, onStop, and onDestroy.\n• Explicit Intents launch specific components within your app, while Implicit Intents invoke system capabilities.\n• Always save critical UI state during configuration changes like screen rotations.</string>
+    <string name="lesson_2_content">An Activity represents a single focused screen that users can interact with. Understanding the Activity Lifecycle is essential for creating smooth, crash-free mobile experiences.\n\nAs users navigate into, out of, and back to your application, Activity instances transition through six core callback states:\n• onCreate(): Initializes UI components, inflates layouts, and binds data structures.\n• onStart(): Makes the activity visible to the user as it prepares for foreground interaction.\n• onResume(): Brings the activity into the foreground focus where user interaction occurs.\n• onPause(): Triggers when another component gains partial focus, indicating user departure.\n• onStop(): Executes when the activity is no longer visible on screen.\n• onDestroy(): Performs final cleanup before the activity instance is reclaimed by the system.\n\nIntents serve as message objects used to request actions from other components. Explicit Intents explicitly specify the target class (such as opening SettingsActivity from MainActivity), while Implicit Intents declare general actions (such as opening a web URL or sharing text) that the Android system resolves using available apps.</string>
+
+    <!-- Lesson 3: Persistent Storage -->
+    <string name="lesson_3_title">Persistent Local Storage with SharedPreferences</string>
+    <string name="lesson_3_category">Storage &amp; Data</string>
+    <string name="lesson_3_read_time">5 min read</string>
+    <string name="lesson_3_takeaways">• SharedPreferences stores key-value pairs persistently in XML format.\n• Always use apply() for asynchronous background writes instead of commit().\n• Ideal for user settings, UI preferences, and app configuration flags.</string>
+    <string name="lesson_3_content">Android provides multiple options for persisting data locally, with SharedPreferences being the primary mechanism for saving small key-value data structures.\n\nSharedPreferences writes data asynchronously to an XML file inside the application\'s private internal storage directory (/data/data/com.example.myass2/shared_prefs/). This ensures that saved user preferences—such as selected app themes, text scaling, or language choices—remain persistent across full application restarts and device reboots.\n\nBest Practices for SharedPreferences:\n1. Singleton Pattern: Centralize preference access through a dedicated manager class (such as PreferencesManager) to prevent duplicate instance overhead and ensure clean code architecture.\n2. Non-blocking Writes: Always invoke .apply() instead of .commit(). While .commit() writes data synchronously on the main thread and can cause UI stutters (ANR), .apply() safely writes in-memory changes immediately and commits to disk asynchronously in the background.\n3. Encapsulation &amp; Enums: Map raw string constants to strongly-typed Enums (e.g., TextSize) to eliminate runtime typos and enforce compile-time safety.</string>
+
+    <!-- Lesson 4: UI & Accessibility -->
+    <string name="lesson_4_title">Designing Accessible &amp; Responsive UI (Typography &amp; RTL)</string>
+    <string name="lesson_4_category">UI &amp; Accessibility</string>
+    <string name="lesson_4_read_time">7 min read</string>
+    <string name="lesson_4_takeaways">• Support internationalization by using Start/End constraint attributes instead of Left/Right.\n• Wrap text content in scrollable containers to accommodate dynamic typography scaling without layout clipping.\n• Externalize every user-facing string into localized values resource files.</string>
+    <string name="lesson_4_content">Designing user interfaces that adapt seamlessly to diverse languages, screen dimensions, and accessibility requirements is a hallmark of high-quality Android development.\n\nRight-to-Left (RTL) Localization:\nTo support languages such as Arabic and Hebrew, layouts must automatically mirror their alignment and padding. Replace deprecated alignment attributes (layout_constraintLeft_toLeftOf, paddingLeft) with start and end attributes (layout_constraintStart_toStartOf, paddingStart). Combined with android:supportsRtl="true" in AndroidManifest.xml, your layout engine automatically reverses layout flow based on device locale context.\n\nDynamic Typography &amp; Accessibility:\nUsers often adjust system text sizes or customize in-app typography for better legibility. To prevent text truncation, button overlap, or visual clipping:\n• Always use sp (Scale-independent Pixels) for font sizing.\n• Wrap variable-height content in NestedScrollView or RecyclerView.\n• Avoid hardcoding fixed heights (e.g., android:layout_height="100dp") on container elements; use wrap_content combined with minimum heights.</string>
+
+    <!-- Lesson 5: Best Practices -->
+    <string name="lesson_5_title">Best Practices for Personalized Learning Apps</string>
+    <string name="lesson_5_category">Best Practices</string>
+    <string name="lesson_5_read_time">4 min read</string>
+    <string name="lesson_5_takeaways">• Real-time UI updates boost user engagement and learning retention.\n• Maintain separation of concerns across Data, Model, and Presentation layers.\n• Combine ViewBinding with Material 3 design guidelines for modern, responsive interfaces.</string>
+    <string name="lesson_5_content">Educational and personalized learning applications thrive when user preferences, accessibility settings, and localized content work together seamlessly.\n\nKey Engineering Principles:\n1. Instant Feedback &amp; Live Previews: When users modify settings (such as text scaling or interface language), providing instant visual feedback prevents confusion and creates an intuitive user experience.\n2. Clean Layered Architecture: Distribute application logic cleanly among distinct packages:\n   - model/: Data transfer objects and immutable entities (e.g., Lesson.java).\n   - data/: Persistence managers and repositories handling local storage (e.g., PreferencesManager.java, LessonRepository.java).\n   - utils/: Context wrappers and localized configuration helpers (e.g., LocaleHelper.java).\n   - ui/: Presentation activities, adapters, and view bindings (e.g., BaseActivity, MainActivity, LessonDetailActivity, SettingsActivity).\n3. Type-Safe ViewBinding: Replace findViewById calls with compile-time type-safe ViewBinding. ViewBinding eliminates NullPointerExceptions, reduces boilerplate, and optimizes runtime view lookup performance.</string>
+</resources>

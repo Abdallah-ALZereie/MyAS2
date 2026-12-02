@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Application & Navigation -->
+    <string name="app_name">سمارت ليرن</string>
+    <string name="app_subtitle">أساسيات تطوير تطبيقات الهاتف المحمول</string>
+    <string name="course_overview_title">لوحة تحكم الدورة</string>
+    <string name="course_overview_desc">أتقن المفاهيم الأساسية لنظام الأندرويد من خلال 5 دروس تفاعلية ومخصصة.</string>
+    <string name="action_settings">الإعدادات</string>
+    <string name="nav_back">رجوع</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="language_section_title">لغة التطبيق</string>
+    <string name="language_section_desc">اختر لغتك المفضلة لواجهة التطبيق والمحتوى التعليمي.</string>
+    <string name="lang_english">English (English)</string>
+    <string name="lang_arabic">العربية (العربية)</string>
+    <string name="text_size_section_title">حجم الخط</string>
+    <string name="text_size_section_desc">اضبط حجم الخط عبر جميع الشاشات لقراءة أفضل وأوضح.</string>
+    <string name="size_small">صغير</string>
+    <string name="size_medium">متوسط</string>
+    <string name="size_large">كبير</string>
+    <string name="live_preview_title">معاينة الخط المباشرة</string>
+    <string name="preview_card_category">فئة المعاينة • قراءة 5 دقائق</string>
+    <string name="preview_card_title">تغيير حجم الخط التفاعلي</string>
+    <string name="preview_card_body">اختيار خيار حجم الخط يحدد فوراً هذه المعاينة ويطبق على جميع الشاشات في الوقت الفعلي.</string>
+
+    <!-- Lesson Detail Screen -->
+    <string name="key_takeaways_title">النقاط الرئيسية</string>
+    <string name="lesson_overview_title">محتوى الدرس</string>
+    <string name="active_preferences">الإعدادات النشطة</string>
+    <string name="active_config_format">%1$s • %2$s</string>
+    <string name="badge_lang_en">الإنجليزية</string>
+    <string name="badge_lang_ar">العربية</string>
+    <string name="badge_size_small">خط صغير</string>
+    <string name="badge_size_medium">خط متوسط</string>
+    <string name="badge_size_large">خط كبير</string>
+
+    <!-- Lesson 1: Architecture -->
+    <string name="lesson_1_title">مقدمة في بنية نظام الأندرويد ومكوناته</string>
+    <string name="lesson_1_category">الهندسة المعمارية</string>
+    <string name="lesson_1_read_time">قراءة 5 دقائق</string>
+    <string name="lesson_1_takeaways">• يعتمد نظام الأندرويد على بنية متعددة الطبقات (نواة لينكس، طبقة هيدروليكية HAL، بيئة ART، مكتبات سفلية، إطار عمل Java، والتطبيقات).\n• تشمل المكونات الرئيسية للتطبيق: النشاط (Activity)، الخدمة (Service)، مستقبل البث (BroadcastReceiver)، ومزود المحتوى (ContentProvider).\n• يضمن الفصل النظيف بين المكونات استقرار التطبيق وكفاءة المهام الخلفية وسهولة الصيانة.</string>
+    <string name="lesson_1_content">تتكون بنية تطبيقات الأندرويد الحديثة من طبقات قوية ومستقلة تتيح القابلية للتوسع والاستقرار عبر ملايين الأجهزة.\n\nفي المستوى الأساسي، تتولى نواة لينكس (Linux Kernel) إدارة العمليات وتجريد العتاد وأمان الجهاز. وفوقها، تقوم بيئة تشغيل الأندرويد (ART) بتنفيذ البرمجيات المجمعة بكفاءة عالية باستخدام التجميع المسبق (AOT) والتجميع الفوري (JIT).\n\nتتفاعل التطبيقات مع عتاد النظام عبر إطار عمل Java API. يوفر هذا الإطار 4 مكونات رئيسية للتطبيق:\n1. الأنشطة (Activities): تعرض واجهات بصرية لتفاعل المستخدم.\n2. الخدمات (Services): تنفذ المهام الخلفية طويلة الأمد بدون واجهة.\n3. مستقبلات البث (Broadcast Receivers): تستمع إلى الإشعارات والإعلانات العامة للنظام.\n4. مزودو المحتوى (Content Providers): يديرون ويشاركون بيانات التطبيق بأمان مع التطبيقات الأخرى.\n\nإن الالتزام بإرشادات البنية الموصى بها يضمن فصل منطق واجهة المستخدم عن منطق الأعمال، مما يجعل تطبيقاتك سهلة الاختبار والصيانة وسريعة الاستجابة.</string>
+
+    <!-- Lesson 2: Core Components -->
+    <string name="lesson_2_title">فهم الأنشطة ودورة الحياة والمقاصد (Intents)</string>
+    <string name="lesson_2_category">المكونات الأساسية</string>
+    <string name="lesson_2_read_time">قراءة 6 دقائق</string>
+    <string name="lesson_2_takeaways">• تتكون دورة حياة النشاط من onCreate و onStart و onResume و onPause و onStop و onDestroy.\n• تطلق المقاصد الصريحة (Explicit Intents) مكونات محددة داخل تطبيقك، بينما تستدعي المقاصد الضمنية (Implicit Intents) قدرات النظام.\n• احرص دائماً على حفظ حالة الواجهة المهمة أثناء تغييرات التكوين مثل تدوير الشاشة.</string>
+    <string name="lesson_2_content">يمثل النشاط (Activity) شاشة واحدة تركز على تفاعل المستخدم. يعد فهم دورة حياة النشاط أمراً أساسياً لإنشاء تجارب سريعة وخالية من الأخطاء.\n\nعندما يتنقل المستخدمون داخل التطبيق وخارجه، تمر الأنشطة بست حالات استدعاء رئيسية:\n• onCreate(): يتهيأ مكونات الواجهة وتضخيم التخطيطات وتجميع البيانات.\n• onStart(): يجعل النشاط مرئياً للمستخدم تمهيداً للتفاعل.\n• onResume(): يجلب النشاط إلى الواجهة الأمامية حيث يحدث التفاعل المباشر.\n• onPause(): يتم تفعيله عندما يكتسب مكون آخر تركيزاً جزئياً.\n• onStop(): ينفذ عندما لا يعود النشاط مرئياً على الشاشة.\n• onDestroy(): يجري التنظيف النهائي قبل استرداد النظام لذاكرة النشاط.\n\nتُستخدم المقاصد (Intents) كرسائل لطلب إجراءات من مكونات أخرى. تحدد المقاصد الصريحة الفئة المستهدفة بوضوح (مثل فتح SettingsActivity من MainActivity)، بينما تعلن المقاصد الضمنية عن إجراءات عامة (مثل فتح رابط ويب) يعالجها نظام الأندرويد.</string>
+
+    <!-- Lesson 3: Persistent Storage -->
+    <string name="lesson_3_title">التخزين المحلي الدائم باستخدام SharedPreferences</string>
+    <string name="lesson_3_category">التخزين والبيانات</string>
+    <string name="lesson_3_read_time">قراءة 5 دقائق</string>
+    <string name="lesson_3_takeaways">• تخزن SharedPreferences أزواج المفتاح والقيمة بشكل دائم بصيغة XML.\n• استخدم دائماً apply() للكتابة غير المتزامنة في الخلفية بدلاً من commit().\n• مثالية لإعدادات المستخدم وتفضيلات الواجهة وخيارات التكوين.</string>
+    <string name="lesson_3_content">يوفر الأندرويد خيارات متعددة لحفظ البيانات محلياً، وتعتبر SharedPreferences الآلية الرئيسية لحفظ بيانات المفتاح والقيمة الصغيرة.\n\nتكتب SharedPreferences البيانات بشكل غير متزامن في ملف XML داخل الدليل الخاص بالتطبيق (/data/data/com.example.myass2/shared_prefs/). يضمن ذلك بقاء تفضيلات المحفوظة (مثل اللغة وحجم الخط) قائمة حتى بعد إغلاق التطبيق وإعادة تشغيل الجهاز.\n\nأفضل الممارسات لاستخدام SharedPreferences:\n1. نمط المنفرد (Singleton): مركزية الوصول للبيانات عبر كلاس إداري مخصص (مثل PreferencesManager) لمنع التكرار وضمان نظافة الكود.\n2. الكتابة غير الحاجبة: استدعِ دائماً apply() بدلاً من commit(). بينما تقوم commit() بالكتابة المتزامنة على الخيط الرئيسي وقد تسبب بطئاً (ANR)، تقوم apply() بالكتابة الآمنة في الذاكرة والكتابة على القرص في الخلفية.\n3. التغليف والأنواع المحددة: اربط النصوص بالأنواع المحددة (Enums) للقضاء على الأخطاء الإملائية وأخطاء التشغيل.</string>
+
+    <!-- Lesson 4: UI & Accessibility -->
+    <string name="lesson_4_title">تصميم واجهات سهلة الاستخدام ومستجيبة (الخطوط ودعم RTL)</string>
+    <string name="lesson_4_category">الواجهة وإمكانية الوصول</string>
+    <string name="lesson_4_read_time">قراءة 7 دقائق</string>
+    <string name="lesson_4_takeaways">• دعم التدويل باستخدام سمات Start/End بدلاً من Left/Right.\n• غلف محتوى النصوص في حاويات قابلة للتمرير لاستيعاب تغيير حجم الخط دون قطع الواجهة.\n• استخرج كل النصوص في ملفات الموارد المترجمة.</string>
+    <string name="lesson_4_content">يعد تصميم واجهات المستخدم التي تتكيف بسلاسة مع اللغات المختلفة وأبعاد الشاشات ومتطلبات إمكانية الوصول علامة فارقة في تطوير الأندرويد الاحترافي.\n\nالتدويل والتوجيه من اليمين إلى اليسار (RTL):\nلدعم لغات مثل العربية، يجب أن تعكس التخطيطات محاذاتها وهوامشها تلقائياً. استبدل سمات المحاذاة القديمة (Left/Right) بسمات البداية والنهاية (Start/End). مع android:supportsRtl="true" في AndroidManifest.xml، سيعكس محرك التخطيط اتجاه الواجهة تلقائياً حسب لغة الجهاز.\n\nالخطوط الديناميكية وإمكانية الوصول:\nيقوم المستخدمون غالباً بتغيير حجم الخط للنظام أو داخل التطبيق لقراءة أفضل. لمنع قص النصوص أو تداخل الأزرار:\n• استخدم دائماً وحدات sp لحجم الخطوط.\n• غلف المحتوى متغير الارتفاع في NestedScrollView أو RecyclerView.\n• تجنب تحديد ارتفاع ثابت للحاويات، واستخدم wrap_content مع الارتفاع الأدنى.</string>
+
+    <!-- Lesson 5: Best Practices -->
+    <string name="lesson_5_title">أفضل الممارسات لتطبيقات التعلم المخصصة</string>
+    <string name="lesson_5_category">أفضل الممارسات</string>
+    <string name="lesson_5_read_time">قراءة 4 دقائق</string>
+    <string name="lesson_5_takeaways">• التحديثات الفورية للواجهة تزيد من تفاعل المستخدم واستيعابه.\n• حافظ على فصل المسؤوليات بين طبقات البيانات والنموذج والعرض.\n• اجمع بين ViewBinding وإرشادات Material 3 لواجهات حديثة ومستجيبة.</string>
+    <string name="lesson_5_content">تزدهر تطبيقات التعلم المخصصة عندما تعمل تفضيلات المستخدم وإعدادات إمكانية الوصول والمحتوى المترجم معاً بسلاسة.\n\nالمبادئ الهندسيّة الرئيسية:\n1. التغذية الراجعة الفورية والمعاينة المباشرة: عندما يغير المستخدم الإعدادات (مثل حجم الخط أو اللغة)، فإن تقديم معاينة مرئية فورية يمنع التشتت ويخلق تجربة بديهية.\n2. البنية المعمارية النظيفة: وزع منطق التطبيق بين حزم مستقيمة:\n   - model/: كائنات نقل البيانات (مثل Lesson.java).\n   - data/: مدير التخزين والمستودعات (مثل PreferencesManager.java و LessonRepository.java).\n   - utils/: مساعِدة التكوين واللغة (مثل LocaleHelper.java).\n   - ui/: الأنشطة والمحولات ورابط الواجهة (مثل BaseActivity و MainActivity و LessonDetailActivity و SettingsActivity).\n3. ربط الواجهات الآمن (ViewBinding): استبدل findViewById بـ ViewBinding الآمن في وقت التجميع، والذي يمنع أخطاء NullPointer ويقلل التعقيد.</string>
+</resources>
